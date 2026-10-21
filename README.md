@@ -1,18 +1,18 @@
 # Hey, I'm Latha 👋
 
-### `CSE Student | Developer in Progress | Professional Bug Negotiator 💀`
+### `CSE Student | Developer in Progress | Professional Bug Negotiator `
 
 I’m Latha — a Computer Science student from Hyderabad, India 🇮🇳  
 currently figuring out how to turn **“I have an idea”** into **“wait... I actually built this.”**
 
 I enjoy learning by doing, breaking things while learning,  
-and then spending an unreasonable amount of time figuring out **why that one semicolon ruined everything.** 😭
+and then spending an unreasonable amount of time figuring out **why that one semicolon ruined everything.** 
 
 I'm especially interested in **Software Development, Frontend Development, Java, JavaScript, Data Structures & Algorithms, and AI-powered applications.**
 
 My current mission is simple:
 
-> **Learn deeply. Build consistently. Get better every day. 🚀**
+> **Learn deeply. Build consistently. Get better every day. **
 
 ---
 
@@ -25,7 +25,7 @@ My current mission is simple:
 - 🧩 **Data Structures & Algorithms** — currently convincing my brain that recursion is not personal
 - 🗄️ **SQL** — learning how to talk to databases without starting a fight
 - 🤖 **AI & AI-powered applications** — exploring how intelligent systems can solve real-world problems
-- 🔧 **Git & GitHub** — learning to collaborate, contribute, and actually keep track of what I break 😭
+- 🔧 **Git & GitHub** — learning to collaborate, contribute, and actually keep track of what I break 
 
 ---
 
@@ -62,7 +62,7 @@ Right now, I'm somewhere between:
 ↓  
 `"OH... that's why."`  
 ↓  
-`"Don't touch the code. IT WORKS." 💀`
+`"Don't touch the code. IT WORKS." `
 
 But every bug, every failed attempt, and every new concept is part of the process.
 
@@ -97,7 +97,7 @@ But every bug, every failed attempt, and every new concept is part of the proces
 
 One concept at a time.  
 One bug at a time.  
-One `git push` at a time. 😭
+One `git push` at a time. 
 
 ---
 
@@ -112,7 +112,7 @@ One `git push` at a time. 😭
 And yes...
 
 > **My code may not be perfect yet.  
-> But at least the bugs are giving me free experience. 💀**
+> But at least the bugs are giving me free experience. **
 
 ---
 
